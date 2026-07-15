@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/form-html/static/css/main.ff9b9ec5.css",
+    "main.js": "/form-html/static/js/main.004a3c56.js",
+    "index.html": "/form-html/index.html",
+    "main.ff9b9ec5.css.map": "/form-html/static/css/main.ff9b9ec5.css.map",
+    "main.004a3c56.js.map": "/form-html/static/js/main.004a3c56.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ff9b9ec5.css",
+    "static/js/main.004a3c56.js"
+  ]
+}
